@@ -1,0 +1,51 @@
+--- GLOBAL BRAND COMBINATIONS PER LETTER ---
+Source Name: Nelson Mivule
+
+POSITION 1: N------------------------------
+ Forward: N, Ne, Nel, Nels, Nelso, Nelson, NelsonM, NelsonMi, NelsonMiv, NelsonMivu, NelsonMivul, NelsonMivule
+ Backward: N
+
+POSITION 2: e------------------------------
+ Forward: e, el, els, elso, elson, elsonM, elsonMi, elsonMiv, elsonMivu, elsonMivul, elsonMivule
+ Backward: e, Ne
+
+POSITION 3: l------------------------------
+ Forward: l, ls, lso, lson, lsonM, lsonMi, lsonMiv, lsonMivu, lsonMivul, lsonMivule
+ Backward: l, el, Nel
+
+POSITION 4: s------------------------------
+ Forward: s, so, son, sonM, sonMi, sonMiv, sonMivu, sonMivul, sonMivule
+ Backward: s, ls, els, Nels
+
+POSITION 5: o------------------------------
+ Forward: o, on, onM, onMi, onMiv, onMivu, onMivul, onMivule
+ Backward: o, so, lso, elso, Nelso
+
+POSITION 6: n------------------------------
+ Forward: n, nM, nMi, nMiv, nMivu, nMivul, nMivule
+ Backward: n, on, son, lson, elson, Nelson
+
+POSITION 7: M------------------------------
+ Forward: M, Mi, Miv, Mivu, Mivul, Mivule
+ Backward: M, nM, onM, sonM, lsonM, elsonM, NelsonM
+
+POSITION 8: i------------------------------
+ Forward: i, iv, ivu, ivul, ivule
+ Backward: i, Mi, nMi, onMi, sonMi, lsonMi, elsonMi, NelsonMi
+
+POSITION 9: v------------------------------
+ Forward: v, vu, vul, vule
+ Backward: v, iv, Miv, nMiv, onMiv, sonMiv, lsonMiv, elsonMiv, NelsonMiv
+
+POSITION 10: u------------------------------
+ Forward: u, ul, ule
+ Backward: u, vu, ivu, Mivu, nMivu, onMivu, sonMivu, lsonMivu, elsonMivu, NelsonMivu
+
+POSITION 11: l------------------------------
+ Forward: l, le
+ Backward: l, ul, vul, ivul, Mivul, nMivul, onMivul, sonMivul, lsonMivul, elsonMivul, NelsonMivul
+
+POSITION 12: e------------------------------
+ Forward: e
+ Backward: e, le, ule, vule, ivule, Mivule, nMivule, onMivule, sonMivule, lsonMivule, elsonMivule, NelsonMivule
+
